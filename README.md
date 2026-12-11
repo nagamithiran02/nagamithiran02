@@ -152,13 +152,14 @@ I am a **Bachelor of Computer Science (Computer Networks and Security)** undergr
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub & Engineering Snapshot
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nagamithiran02&show_icons=true&theme=github_dark&hide_border=true&bg_color=090D16&title_color=10B981&icon_color=34D399&text_color=D1D5DB" alt="GitHub Stats Card" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nagamithiran02&layout=compact&theme=github_dark&hide_border=true&bg_color=090D16&title_color=10B981&text_color=D1D5DB" alt="Top Languages Card" height="170" />
+| Focus Area | Current Work & Highlights |
+| :--- | :--- |
+| **Client-Side Crypto Web App** | [`cipher-chat`](https://github.com/nagamithiran02/cipher-chat) — Configurable Caesar cipher (1–25) + UTF-8 Base64 layer ([Live Demo](https://nagamithiran02.github.io/cipher-chat/)) |
+| **Credential & Entropy Tooling** | [`password-entropy-analyzer`](https://github.com/nagamithiran02/password-entropy-analyzer) — Shannon entropy scoring, pattern heuristics, & `secrets` generator |
+| **Core Stack & Environment** | C++, Java, Python, HTML/CSS/JS • Linux / Ubuntu, Git, VS Code |
 
-<br /><br />
-
-<img src="
+</div>
