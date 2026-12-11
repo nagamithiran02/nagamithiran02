@@ -92,7 +92,7 @@ I am a **Bachelor of Computer Science (Computer Networks and Security)** undergr
 ### 1. 🔐 CipherChat — Client-Side Private Message Encoder
 <table>
   <tr>
-    <td width="62%" valign="top">
+    <td width="58%" valign="top">
       <p>
         A zero-dependency browser web app that encodes and decodes messages locally using a configurable <b>Caesar Cipher (shifts 1–25)</b> paired with an optional <b>Unicode-safe Base64 stealth layer</b> for emojis, spaces, and special characters.
       </p>
@@ -107,9 +107,10 @@ I am a **Bachelor of Computer Science (Computer Networks and Security)** undergr
         <a href="https://github.com/nagamithiran02/cipher-chat"><b>📂 Source Code →</b></a>
       </p>
     </td>
-    <td width="38%" valign="middle" align="center">
-      <b>100% Browser-Based</b><br />
-      <sub>No server storage • UTF-8 safe • 1-click copy</sub>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://nagamithiran02.github.io/cipher-chat/">
+        <img src="https://raw.githubusercontent.com/nagamithiran02/cipher-chat/main/cipher-chat-demo.gif" alt="CipherChat Preview" width="420" />
+      </a>
     </td>
   </tr>
 </table>
@@ -158,7 +159,7 @@ I am a **Bachelor of Computer Science (Computer Networks and Security)** undergr
 
 <br /><br />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nagamithiran02&theme=github-dark-blue&hide_border=true&background=090D16&ring=10B981&fire=34D399&currStreakLabel=10B981&sideLabels=D1D5DB&dates=9CA3AF" alt="GitHub Streak Card" height="170" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=nagamithiran02&theme=github_dark-blue&hide_border=true&background=090D16&ring=10B981&fire=34D399&currStreakLabel=10B981&sideLabels=D1D5DB&dates=9CA3AF" alt="GitHub Streak Card" height="170" />
 
 </div>
 
