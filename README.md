@@ -161,6 +161,8 @@ I am a **Bachelor of Computer Science (Computer Networks and Security)** undergr
 
 </div>
 
+---
+
 <div align="center">
 
 <img src="./footer.svg" width="100%" alt="Nagamithiran Ramis — Cybersecurity & Software Engineering" />
