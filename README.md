@@ -160,3 +160,9 @@ I am a **Bachelor of Computer Science (Computer Networks and Security)** undergr
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nagamithiran02&layout=compact&theme=github_dark&hide_border=true&bg_color=090D16&title_color=10B981&text_color=D1D5DB" alt="Top Languages Card" height="170" />
 
 </div>
+
+<div align="center">
+
+<img src="./footer.svg" width="100%" alt="Nagamithiran Ramis — Cybersecurity & Software Engineering" />
+
+<br />
