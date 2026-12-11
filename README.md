@@ -156,7 +156,7 @@ I am a **Bachelor of Computer Science (Computer Networks and Security)** undergr
 
 <div align="center">
 
-<img src="./stats-card.svg" alt="GitHub Stats Card" height="170" />
-<img src="./top-langs.svg" alt="Top Languages Card" height="170" />
+<img src="https://github-stats-extended.vercel.app/api?username=nagamithiran02&show_icons=true&theme=github_dark&hide_border=true&bg_color=090D16&title_color=10B981&icon_color=34D399&text_color=D1D5DB" alt="GitHub Stats Card" height="170" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nagamithiran02&layout=compact&theme=github_dark&hide_border=true&bg_color=090D16&title_color=10B981&text_color=D1D5DB" alt="Top Languages Card" height="170" />
 
 </div>
