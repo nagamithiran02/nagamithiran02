@@ -109,7 +109,7 @@ I am a **Bachelor of Computer Science (Computer Networks and Security)** undergr
     </td>
     <td width="42%" valign="middle" align="center">
       <a href="https://nagamithiran02.github.io/cipher-chat/">
-        <img src="https://raw.githubusercontent.com/nagamithiran02/cipher-chat/main/cipherChat.gif" alt="CipherChat Preview" width="420" />
+        <img src="https://raw.githubusercontent.com/nagamithiran02/cipher-chat/main/CipherChat.gif" alt="CipherChat Preview" width="420" />
       </a>
     </td>
   </tr>
