@@ -120,14 +120,16 @@ I am a **Bachelor of Computer Science (Computer Networks and Security)** undergr
   <tr>
     <td width="58%" valign="top">
       <p>
-        A modular <b>Python</b> tool for evaluating password unpredictability via Shannon entropy, detecting common/weak patterns, and generating stronger credentials.
+        A modular <b>Python</b> and <b>Streamlit</b> tool for evaluating password unpredictability via Shannon entropy, detecting common/weak patterns, and generating stronger credentials.
       </p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Security-Entropy%20%26%20Heuristics-064E3B?style=flat-square&logoColor=34D399" alt="Security" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+        <img src="https://img.shields.io/badge/Security-Entropy%20%26%20Heuristics-064E3B?style=flat-square&logo=shield&logoColor=34D399" alt="Security" />
       </p>
       <p>
-        <a href="https://github.com/nagamithiran02/password-entropy-analyzer"><b>📂 Explore Repository →</b></a>
+        <a href="https://password-entropy-analyzer-muugqejmjgmgbxg3hxwnn9.streamlit.app/"><b>🌐 Live Demo →</b></a> &nbsp;|&nbsp;
+        <a href="https://github.com/nagamithiran02/password-entropy-analyzer"><b>📂 Source Code →</b></a>
       </p>
     </td>
     <td width="42%" valign="middle" align="center">
@@ -159,30 +161,4 @@ I am a **Bachelor of Computer Science (Computer Networks and Security)** undergr
 
 <br /><br />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nagamithiran02&theme=github_dark-blue&hide_border=true&background=090D16&ring=10B981&fire=34D399&currStreakLabel=10B981&sideLabels=D1D5DB&dates=9CA3AF" alt="GitHub Streak Card" height="170" />
-
-</div>
-
----
-
-## 📬 Contact Information
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/naga1202">
-  <img src="https://img.shields.io/badge/LinkedIn-naga1202-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:nagamithiranr@gmail.com">
-  <img src="https://img.shields.io/badge/Email-nagamithiranr%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://github.com/nagamithiran02">
-  <img src="https://img.shields.io/badge/GitHub-nagamithiran02-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
-</div>
-
-<br />
-
-<div align="center">
-  <img src="./footer.svg" width="100%" alt="Nagamithiran Ramis Footer" />
-</div>
+<img src="
